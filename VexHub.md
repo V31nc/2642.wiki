@@ -31,6 +31,7 @@ return Table
 * `PluginCreator` (_string_): Your name, as the creator of the plugin.
 
 **Scripts**
+
 The `Scripts` table holds one or more scripts, each defined by a unique key (`ScriptName`) with the following fields:
 
 * `Owner` (string): The owner or author of the script.
