@@ -64,12 +64,12 @@ return Table
 ```
 
 # Usage Instructions
-1. Define Plugin Metadata: Set the PluginName, PluginLogo, and PluginCreator fields to appropriate values.
-2. Add Scripts: Within the Scripts table, define each script with a unique key. Populate the fields (Owner, Description, GameId, RigType, and Script) for each script.
-3. Return the Table: Ensure the table is returned at the end of the script file.
+1. **Define Plugin Metadata**: Set the `PluginName`, `PluginLogo`, and `PluginCreator` fields to appropriate values.
+2. **Add Scripts**: Within the Scripts table, define each script with a unique key. Populate the fields (`Owner`, `Description`, `GameId`, `RigType`, and `Script`) for each script.
+3. **Return the Table**: Ensure the table is returned at the end of the script file.
 
 # Creating Multiple Scripts
-You can add multiple scripts to your plugin by adding more entries in the Scripts table. Each script must have a unique key.
+You can add multiple scripts to your plugin by adding more entries in the `Scripts` table. Each script must have a unique key.
 
 ```lua
 local Table = {
