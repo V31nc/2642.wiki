@@ -1,1 +1,1 @@
-Welcome to the 2642 wiki!
+Check out [Plugins](https://github.com/V31nc/2642/wiki/Plugins)
