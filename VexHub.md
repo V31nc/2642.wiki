@@ -23,3 +23,9 @@ local Table = {
 
 return Table
 ```
+
+## Fields
+### Plugin Metadata
+**PluginName** (_string_): The name of your plugin.
+**PluginLogo** (_string_): The image ID for your plugin's logo.
+**PluginCreator** (_string_): Your name, as the creator of the plugin.
