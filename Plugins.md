@@ -1,6 +1,6 @@
 This documentation provides an overview of how to create and configure plugins for VexHub using the provided code template. Each plugin consists of metadata and a collection of scripts with specific attributes and functionality.
 
-## Plugin Table Structure
+# Plugin Table Structure
 The plugin configuration is defined in a Lua table with the following structure:
 ```lua
 local Table = {
@@ -23,13 +23,13 @@ local Table = {
 return Table
 ```
 
-## Fields
-### Plugin Metadata
+# Fields
+## Plugin Metadata
 * `PluginName` (_string_): The name of your plugin.
 * `PluginLogo` (_string_): The image ID for your plugin's logo.
 * `PluginCreator` (_string_): Your name, as the creator of the plugin.
 
-### Scripts
+## Scripts
 The `Scripts` table holds one or more scripts, each defined by a unique key (`ScriptName`) with the following fields:
 
 * `Owner` (string): The owner or author of the script.
@@ -38,7 +38,7 @@ The `Scripts` table holds one or more scripts, each defined by a unique key (`Sc
 * `RigType` (string): Specifies the rig type the script is compatible with. Choices are `R6`, `R15`, or `Any`.
 * `Script` (function): The actual script code to be executed.
 
-## Example
+# Example
 Here is an example of how you might configure a plugin with one script:
 ```lua
 local Table = {
@@ -61,12 +61,12 @@ local Table = {
 return Table
 ```
 
-## Usage Instructions
+# Usage Instructions
 1. Define Plugin Metadata: Set the PluginName, PluginLogo, and PluginCreator fields to appropriate values.
 2. Add Scripts: Within the Scripts table, define each script with a unique key. Populate the fields (Owner, Description, GameId, RigType, and Script) for each script.
 3. Return the Table: Ensure the table is returned at the end of the script file.
 
-## Creating Multiple Scripts
+# Creating Multiple Scripts
 You can add multiple scripts to your plugin by adding more entries in the Scripts table. Each script must have a unique key.
 
 ```lua
