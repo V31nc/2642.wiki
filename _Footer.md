@@ -1,1 +1,0 @@
-**VexHub Plugins are inspired to Infinite Yeild Plugins. Check them out and support them also! **
