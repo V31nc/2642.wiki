@@ -2,7 +2,8 @@
 
 Step 1: Copy this Table as reference
 
-`local Table = {
+```Lua
+local Table = {
 	["PluginName"] = "", -- The name of the plugin you want to be
 	["PluginLogo"] = "", -- -- The logo of the plugin you want to be (Only the image Id must be putted)
 	["PluginCreator"] = "", -- Your name
@@ -19,4 +20,4 @@ Step 1: Copy this Table as reference
 	}
 }
 
-return Table`
+return Table```
