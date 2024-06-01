@@ -20,4 +20,5 @@ local Table = {
 	}
 }
 
-return Table```
+return Table
+```
