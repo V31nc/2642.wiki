@@ -26,6 +26,15 @@ return Table
 
 ## Fields
 ### Plugin Metadata
-* **PluginName** (_string_): The name of your plugin.
-* **PluginLogo** (_string_): The image ID for your plugin's logo.
-* **PluginCreator** (_string_): Your name, as the creator of the plugin.
+* `PluginName` (_string_): The name of your plugin.
+* `PluginLogo` (_string_): The image ID for your plugin's logo.
+* `PluginCreator` (_string_): Your name, as the creator of the plugin.
+
+**Scripts**
+The `Scripts` table holds one or more scripts, each defined by a unique key (`ScriptName`) with the following fields:
+
+* `Owner` (string): The owner or author of the script.
+* `Description` (string): A brief description of what the script does.
+* `GameId` (number): The ID of the game the script is designed for. Use `0` if the script is universal.
+* `RigType` (string): Specifies the rig type the script is compatible with. Choices are `R6`, `R15`, or `Any`.
+* `Script` (function): The actual script code to be executed.
