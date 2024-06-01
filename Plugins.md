@@ -34,11 +34,11 @@ return Table
 ## Scripts
 The `Scripts` table holds one or more scripts, each defined by a unique key (`ScriptName`) with the following fields:
 
-* `Owner` (string): The owner or author of the script.
-* `Description` (string): A brief description of what the script does.
-* `GameId` (number): The ID of the game the script is designed for. Use `0` if the script is universal.
-* `RigType` (string): Specifies the rig type the script is compatible with. Choices are `R6`, `R15`, or `Any`.
-* `Script` (function): The actual script code to be executed.
+* `Owner` (_string_): The owner or author of the script.
+* `Description` (_string_): A brief description of what the script does.
+* `GameId` (_number_): The ID of the game the script is designed for. Use `0` if the script is universal.
+* `RigType` (_string_): Specifies the rig type the script is compatible with. Choices are `R6`, `R15`, or `Any`.
+* `Script` (_function_): The actual script code to be executed.
 
 # Example
 Here is an example of how you might configure a plugin with one script:
